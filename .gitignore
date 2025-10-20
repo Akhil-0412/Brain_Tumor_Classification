@@ -1,0 +1,6 @@
+# Ignore the dataset folder
+data/
+
+# Python cache
+__pycache__/
+*.pyc
